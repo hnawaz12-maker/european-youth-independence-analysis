@@ -1,8 +1,8 @@
 # Exercise 1: My Learning Agreement
 
 ## 1. What I have read
-- [ ] I have read the fixed rules of the Learning Agreement.
-- [ ] I have read the levels of use for each phase.
+- [x] I have read the fixed rules of the Learning Agreement.
+- [x] I have read the levels of use for each phase.
 
 ## 2. The AI tools I plan to use
 Tool: Claude (Claude Opus 5.6)
@@ -24,9 +24,9 @@ If my plan changes, I declare what I really do in Appendix A.
 As exports, in the folder ai-conversations.
 
 ## 4. What I commit to
-- [ ] I will declare every use of AI in the Generative AI Usage appendix.
-- [ ] I understand that the appendix is mandatory.
-- [ ] I understand that the Learning Agreement may be revised.
+- [x] I will declare every use of AI in the Generative AI Usage appendix.
+- [x] I understand that the appendix is mandatory.
+- [x] I understand that the Learning Agreement may be revised.
 
 ## 5. Date and version
 Name: Hamza Nawaz
