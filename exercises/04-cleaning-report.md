@@ -34,4 +34,4 @@ The join stopped with an error, so the check in my script works.
 - Break in the series in 2025 (housing): Denmark, Luxembourg, Slovakia.
 - Provisional value (housing): Lithuania.
 - Different definition (unemployment): Spain, France.
-- My own limit: TODO
+- My own limit: Young people who live with their parents usually don't pay rent, so a low housing burden in Italy doesn't mean that housing is affordable for young people who want to live independently.
