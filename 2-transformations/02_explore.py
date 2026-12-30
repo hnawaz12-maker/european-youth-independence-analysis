@@ -12,6 +12,8 @@ print("LATEST"); print(ranked.tail(5).to_string(index=False))
 print("Link with unemployment:", round(data["leaving_age"].corr(data["unemployment_pct"]), 2))
 print("Link with housing cost:", round(data["leaving_age"].corr(data["housing_burden_pct"]), 2))
 
+no_greece = data[data["geo"] != "EL"]
+print("Housing cost without Greece:", round(no_greece["leaving_age"].corr(no_greece["housing_burden_pct"]), 2))
 # Q3: the gap between men and women
 raw = pd.read_csv("1-raw-data/yth_demo_030.csv")
 raw = raw[(raw["TIME_PERIOD"] == 2025) & (raw["geo"].isin(data["geo"]))]
